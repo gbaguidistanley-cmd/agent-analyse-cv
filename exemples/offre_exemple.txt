@@ -1,0 +1,19 @@
+Alternance : data engineer (offre inventée)
+Société Exemple, Cergy - 24 mois à partir de septembre 2027
+
+Vos missions :
+- Construire des pipelines de données en Python
+- Écrire des requêtes SQL et améliorer la modélisation de données
+- Suivre la qualité des données avec les équipes métier
+
+Votre profil :
+- Vous préparez un diplôme d'ingénieur en informatique
+- Vous connaissez Python, SQL et Git
+- Vous avez déjà utilisé PostgreSQL ou MySQL
+- Vous êtes à l'aise sous Linux
+- Anglais : B2
+
+Serait un plus :
+- Airflow
+- Docker
+- Power BI
