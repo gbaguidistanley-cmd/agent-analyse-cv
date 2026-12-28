@@ -1,0 +1,24 @@
+Alex MODELE
+alex.modele@example.org | 01 99 00 45 67 | Lyon
+
+PROFIL
+Développeur web junior, 23 ans, bac série C obtenu à l'étranger.
+
+EXPÉRIENCE
+Stage de développement web, agence fictive, 2026
+- Refonte d'un site vitrine en PHP et JavaScript
+- Mise en page avec Bootstrap
+- Pas de Java sur ce poste
+
+PROJETS
+Site de réservation
+- Interface React reliée à une API REST écrite en Node.js
+- Déploiement avec Docker
+
+COMPÉTENCES
+HTML, CSS, PHP, JavaScript, React
+C++, Git
+Tableau de bord de suivi du temps
+
+LANGUES
+Anglais B1

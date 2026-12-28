@@ -1,0 +1,22 @@
+Sam FICTIF
+sam.fictif@example.net
+Né le 4 mars 2004
+
+FORMATION
+BUT réseaux et télécommunications, IUT Exemple, 2025
+
+PROJETS
+Supervision d'un petit réseau
+- Installation de Wazuh sur un serveur Debian
+- Scripts Python pour trier les alertes
+- Service R&D de l'école : prêt de matériel
+Analyse d'une application volontairement vulnérable
+- Recherche des failles du classement OWASP
+
+COMPÉTENCES
+Réseaux : TCP/IP, VLAN, pare-feu
+Bash, Python
+Bonne connaissance du RGPD
+
+LANGUES
+Anglais : A2

@@ -1,0 +1,33 @@
+{
+  "data": {
+    "cv": "../../exemples/cv_exemple.pdf",
+    "offre": "../../exemples/offre_exemple.txt",
+    "statuts": {
+      "Python": "démontrée", "SQL": "démontrée", "Git": "démontrée", "PostgreSQL ou MySQL": "démontrée",
+      "Linux": "citée", "Anglais B2": "citée",
+      "ETL": "absente", "Modélisation de données": "absente", "Qualité des données": "absente",
+      "Airflow": "absente", "Docker": "absente", "Power BI": "absente"
+    },
+    "souhaitees": ["Airflow", "Docker", "Power BI"]
+  },
+  "web": {
+    "cv": "web_cv.txt",
+    "offre": "web_offre.txt",
+    "statuts": {
+      "JavaScript": "démontrée", "React ou Vue.js": "démontrée", "PHP": "démontrée", "API REST": "démontrée",
+      "Docker": "démontrée", "Anglais B1": "citée",
+      "Java": "absente", "Tests automatisés": "absente", "C": "absente", "Tableau": "absente"
+    },
+    "souhaitees": ["Docker", "C", "Tableau"]
+  },
+  "cyber": {
+    "cv": "cyber_cv.txt",
+    "offre": "cyber_offre.txt",
+    "statuts": {
+      "Cybersécurité": "absente", "Réseaux": "citée", "Linux": "démontrée", "Python ou PowerShell": "démontrée",
+      "SIEM": "démontrée", "OWASP": "démontrée",
+      "Kubernetes": "absente", "Docker": "absente", "R": "absente", "Anglais B2": "absente"
+    },
+    "souhaitees": ["OWASP", "Kubernetes", "Docker", "R"]
+  }
+}

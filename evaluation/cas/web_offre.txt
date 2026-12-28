@@ -1,0 +1,14 @@
+Développeur ou développeuse web (offre inventée)
+
+Compétences attendues :
+- JavaScript et React ou Vue.js
+- PHP
+- Conception d'API REST
+- Java
+- Tests unitaires
+- Anglais B1
+
+Bonus :
+- Docker
+- C
+- Tableau

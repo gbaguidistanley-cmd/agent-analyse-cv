@@ -1,0 +1,10 @@
+Analyste en cybersécurité, alternance (offre inventée)
+
+Vous connaissez les réseaux et Linux.
+Vous écrivez des scripts en Python ou PowerShell.
+Une première expérience d'un SIEM est demandée.
+La connaissance d'OWASP est appréciée.
+Kubernetes serait un plus.
+Docker est souhaité.
+Langage R apprécié.
+Niveau B2 en anglais.
