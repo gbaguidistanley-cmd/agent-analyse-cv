@@ -18,15 +18,13 @@ Ce projet sépare donc les rôles : **un programme classique compare, le modèle
 ## Comment ça marche
 
 ```mermaid
-flowchart LR
-    CV[CV : PDF, scan ou texte] --> L[Lecture]
-    O[Offre] --> C[Comparaison sans IA]
-    L --> C
-    L --> M[Masquage : nom, âge, coordonnées]
+flowchart TB
+    CV[CV : PDF, scan ou texte] --> C[Comparaison sans IA]
+    O[Offre] --> C
+    CV --> M[Masquage : nom, âge, coordonnées]
     M --> IA[Modèle local]
-    O --> IA
-    C -- compétences absentes --> IA
-    IA --> V{Citation présente dans le CV ?}
+    C -- offre et compétences absentes --> IA
+    IA --> V{{Citation présente dans le CV ?}}
     V -- oui --> R[Rapport]
     V -- non --> X[Remarque écartée]
     C --> R
