@@ -21,8 +21,8 @@ GAUCHE = [
 ]
 
 DROITE = [
-    ("PROFIL", ["Élève ingénieure en 2e année d'informatique, je cherche une alternance",
-                "de deux ans dans le traitement de données."]),
+    ("PROFIL", ["Élève ingénieure en 2e année d'informatique, intéressée par le",
+                "traitement de données et le travail en équipe."]),
     ("PROJETS", [
         "Suivi de la qualité de l'air (projet d'école, 2026)",
         "- Collecte de 40 000 mesures avec Python et nettoyage avec Pandas",

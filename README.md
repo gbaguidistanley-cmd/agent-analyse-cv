@@ -78,9 +78,9 @@ Résultat complet : [exemples/rapport_exemple.md](exemples/rapport_exemple.md).
 | --- | --- |
 | Statuts corrects sur trois candidatures corrigées à la main | 32 sur 32 |
 | Tests automatiques | 64 réussis |
-| Remarques inventées par un modèle minuscule (SmolLM2, 135 millions de paramètres) | 18 produites, 18 écartées |
+| Remarques inventées par un modèle minuscule (SmolLM2, 135 millions de paramètres) | 25 produites, 25 écartées |
 
-Le « 32 sur 32 » est un contrôle de non-régression, pas une performance en conditions réelles : ces candidatures ont été écrites en même temps que le programme. SmolLM2 est trop petit pour donner de bons conseils : 4 réponses exploitables sur 6, dans un serveur de test compatible avec Ollama. Il a servi à vérifier que les remarques fausses ne passent pas. Pour mesurer un autre modèle :
+Le « 32 sur 32 » est un contrôle de non-régression, pas une performance en conditions réelles : ces candidatures ont été écrites en même temps que le programme. SmolLM2 est trop petit pour donner de bons conseils : 5 réponses exploitables sur 6, dans un serveur de test compatible avec Ollama. Il a servi à vérifier que les remarques fausses ne passent pas. Pour mesurer un autre modèle :
 
 ```
 python evaluation/evaluer.py --modele qwen2.5:3b

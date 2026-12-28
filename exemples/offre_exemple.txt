@@ -1,5 +1,5 @@
-Alternance : data engineer (offre inventée)
-Société Exemple, Cergy - 24 mois à partir de septembre 2027
+Stage : data engineer (offre inventée)
+Société Exemple, Lyon - 6 mois
 
 Vos missions :
 - Construire des pipelines de données en Python
