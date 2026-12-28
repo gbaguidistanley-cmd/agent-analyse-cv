@@ -1,0 +1,9 @@
+# Environnement Python
+.venv/
+__pycache__/
+.pytest_cache/
+# CV et rapports personnels : jamais sur GitHub
+cvs/
+rapports/
+# Réglages
+.env
